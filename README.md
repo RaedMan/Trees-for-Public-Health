@@ -1,5 +1,14 @@
 # Trees for Public Health *(in progress)*
 
+## About This Living Document
+
+Initiated on July 19, 2019, this repository serves as an evolving, firsthand historical account of the conceptualization, development, implementation, and outcomes of Our Roots Chicago.
+
+It documents the public health foundations, community partnerships, scientific evidence, policy frameworks, and operational innovations that helped shape the initiative.
+
+This work remains in progress and will be periodically updated as additional historical documentation, program outcomes, research findings, and contributor acknowledgments are incorporated. Versioned releases are intended to preserve the historical record and facilitate scholarly citation.
+
+
 ## GENESIS
 
 This summary explains how the City of Chicago's [Our Roots Chicago](https://www.chicago.gov/city/en/sites/our-roots-chicago/home.html) went from idea to practice. On June 6, 2019, I was invited to a workshop to discuss trees and their beneficial effects to health by The Nature Conservancy of Illinois at the [2019 Pritzker Forum on Global Cities](https://globalaffairs.org/events/2019-pritzker-forum-global-cities) Workshop "Nature for Urban Health” at the Peggy Notebaert Nature Museum. Chatham House Rules were in effect so I can't reveal the identity of the participants or what was said to encourage open and honest discussions. It was where the spark was lit to work on trees within the Chicago Department of Public Health, when I was the Director of Innovation at the time. And then on July 9, 2019, I attended CRTI's Lydia Scott's presentation at Chi Hack Night on [“Using Urban Forestry Data to Improve Health and Quality of Life in the Chicago Region.”](https://chihacknight.org/events/2019/07/09/chicago-region-trees-initiative) I approached Lydia and we began fruitful conversations around how trees and public health data can be used together to improve community health.
