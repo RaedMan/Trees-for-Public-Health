@@ -1,4 +1,5 @@
-# Trees for Public Health *(in progress)*
+# Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago
+
 
 ## About This Living Document
 
