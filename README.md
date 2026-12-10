@@ -110,9 +110,21 @@ Lydia and I then applied for additional funding through the Inflation Reduction 
 
 
 ## RESULTS
+
 ### Tree Planting Accomplishments and Historical Milestones
 
 Our Roots Chicago established a five-year goal of planting 75,000 trees between 2022 and 2026, with an annual goal of 15,000 trees and an emphasis on equitable tree planting in historically marginalized and underserved communities.
+
+We deliberately began with 11 priority community areas in 2022. Following the successes of our first year and recognizing that many other communities continued to experience significant tree canopy disparities, we worked with CRTI to incorporate updated canopy, public health, social, economic, and environmental data and expanded the number of priority community areas to 22 in 2023.
+
+At the time, we did not have a comprehensive tree inventory or data on the total number of available planting spaces to establish planting targets for each community. Instead, our team decided to align our tree equity goals with the federal [Justice40 Initiative](https://www.govinfo.gov/content/pkg/FR-2021-02-01/html/2021-02177.htm), established in 2021 under Executive Order 14008. Having planted over 30% of trees in our original 11 priority community areas in 2022, we established an equitable tree planting goal of 40% beginning in 2023.
+
+Given that Our Roots Chicago was financed through the City's social bond, establishing measurable goals and maintaining consistency in reporting were particularly important for fiscal accountability and transparency.
+
+We also made a deliberate decision to maintain a stable set of priority community areas for the remainder of the five-year initiative rather than continually adding or removing communities based on annual changes in their relative risk scores. We did not want residents and community organizations to move in and out of program eligibility as their communities' rankings changed. Maintaining this consistency helped lower barriers to participation, streamline program administration and accountability, support the expansion of the Tree Ambassador Program, and sustain the community partnerships we had established.
+
+The expansion to 22 priority community areas and the adoption of the 40% equitable tree planting goal in alignment with Justice40 are documented in our [December 2023 Tree Equity Working Group Year-End Report](https://drive.google.com/file/d/1kAL4Mv1qUsiUUsLtzrv6wWCi4eiWDCpK/view).
+
 
 The following timeline documents significant milestones throughout the initiative, drawing primarily on official City of Chicago press releases and contemporaneous news coverage.
 
@@ -156,6 +168,19 @@ Early City tracking of planting accomplishments is available through the Chicago
 Together, these outcomes demonstrate progress beyond planting numbers alone, including reversing historical net tree losses, increasing resident participation, directing tree planting toward historically underserved communities, and promising early findings regarding tree survival. Long-term success will depend on sustaining equitable tree planting while maintaining and preserving the existing urban canopy.
 
 Additional documentation and analyses, including annual net tree gains and losses, tree survival, and changes in canopy coverage, will be incorporated in future versions of this living historical account.
+
+
+### Tree Inventory and Urban Forest Management Planning
+
+One of the challenges we encountered in developing Our Roots Chicago was the lack of a comprehensive inventory of public trees and available planting spaces. Addressing this data gap was important not only for establishing future equitable tree planting goals but also for maintaining and preserving Chicago's existing urban canopy.
+
+Following discussions with the Illinois Department of Natural Resources (IDNR) about opportunities to address these needs through the Inflation Reduction Act (IRA), Joe McCarthy, Senior City Forester with the Bureau of Forestry, and I worked together on developing the City's grant application in 2024. I developed the community component of the proposal to help ensure that residents would have opportunities to shape how the inventory data would be used, inform urban forestry priorities, and contribute to the development of an updated Urban Forest Management Plan.
+
+On [June 10, 2024](https://mortonarb.org/news/funds-awarded-to-illinois-communities-for-urban-forestry/), The Morton Arboretum announced the award of $3 million to the City of Chicago and $1.5 million to the Chicago Park District through competitive grants funded by the U.S. Forest Service under the direction of IDNR and administered by CRTI.
+
+Joe presented the grant award to the Tree Equity Working Group at our June 11, 2024, meeting.
+
+For us, the inventory was not simply about collecting data on trees. It was also an opportunity to make that data accessible and meaningful to communities, inform community-driven decision-making, and help sustain Chicago's tree equity efforts beyond the original five-year Our Roots Chicago initiative.
 
 
 ### Tree Canopy, Extreme Heat, and Mortality
