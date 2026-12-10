@@ -88,3 +88,16 @@ Mansour, R. (n.d.). *Trees for Public Health: The Origins, Development, and Impl
 **Project initiated:** July 19, 2019
 
 **Author ORCID:** [0000-0002-8484-0730](https://orcid.org/0000-0002-8484-0730)
+
+
+## COPYRIGHT AND USE
+
+This independently maintained historical account is intended to promote transparency, preserve institutional knowledge, document public service, and support scholarly research, education, and informed public policy.
+
+Copyright © 2019–2026 Raed Mansour, to the extent that the author owns the rights to the original narrative, commentary, and analysis. All rights reserved.
+
+Historical facts, publicly available information, ideas, and methods are not claimed as proprietary. Official government work products and third-party materials remain subject to their respective ownership, copyrights, and applicable licensing terms.
+
+Readers are encouraged to reference and cite this work, with appropriate attribution, to advance public health, tree equity, environmental justice, and community-driven urban forestry. Reproduction, republication, or adaptation of copyrighted material beyond uses permitted by applicable law requires permission from the respective rights holder.
+
+This is a personal historical account and does not constitute an official publication or statement of the City of Chicago or its partner organizations.
