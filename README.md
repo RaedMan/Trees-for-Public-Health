@@ -96,7 +96,10 @@ Some of our earliest community partners also documented their experiences with t
 
 This became the [Tree Ambassador Program](https://mortonarb.org/plant-and-protect/chicago-region-trees-initiative/tree-ambassador-program) (TAP). We worked with communities to develop the necessary training and support to get public trees accepted by residents and planted in their neighborhoods, in partnership with The Morton Arboretum's Chicago Region Trees Initiative.
 
-In 2023, Accenture provided pro bono support to help us refine, formalize, and scale the TAP from pilot to program. This work helped facilitate the transition of the program I had developed at CDPH to The Morton Arboretum's Chicago Region Trees Initiative (CRTI) for ongoing administration and expansion.
+In 2023, through a partnership facilitated by Civic Consulting Alliance, Accenture provided eight weeks of pro bono support to help us refine, formalize, and scale the TAP from pilot to program. Accenture helped develop training materials, define organizational roles and responsibilities, and standardize the process for onboarding community-based organizations. This work helped facilitate the transition of the program I had developed at CDPH to The Morton Arboretum's Chicago Region Trees Initiative for ongoing administration and expansion. They also were able to manage their grant funding more efficiently than the City could.
+
+This collaboration is documented on Civic Consulting Alliance's website, [*Small Projects, Massive Waves — Optimizing Chicago’s Tree Planting*](https://www.ccachicago.org/news-projects/small-projects-massive-waves#:~:text=Optimizing%20Chicago%E2%80%99s%20Tree%20Planting), under the Economic Vitality section.
+
 
 We got earmark funding from US Representative Sean Casten to fund seven more community organizations. That is when Lydia and I applied for IRA funding from the USFS and we won funding for 50 more community organizations!
 
@@ -203,6 +206,111 @@ I took these learnings and relationships to other projects, including our extrem
 Everyone has the right to access nature and its health benefits—and to thrive—just as nature and animals require within healthy ecosystems. We brought nature right to thousands of people's homes through Our Roots Chicago — to directly see and feel the benefits of having nature outside their front door.
 
 **Someday, we won't be able to tell where nature ends and the city begins, it will become one.**
+
+
+## ACKNOWLEDGMENTS
+
+Our Roots Chicago was never the accomplishment of one person, organization, department, or administration. It was made possible by the collective efforts of residents, community organizations, government colleagues, researchers, nonprofit partners, and many others who shared a vision of a healthier and more equitable Chicago.
+
+First and foremost, I want to thank the residents of Chicago who welcomed us into their neighborhoods, shared their knowledge and experiences, and trusted us to work alongside them. I am especially grateful to our Tree Ambassadors, who helped build relationships with their neighbors, advocated for trees, and worked to restore their communities' urban canopy.
+
+I would also like to recognize the following individuals and organizations who contributed to the development, implementation, and continued success of Our Roots Chicago and its related programs, including members of the Tree Equity Working Group, past and present that I worked with to build this program together.
+
+Affiliations reflect the organizations with which individuals collaborated during their involvement and may have since changed.
+
+- **Accenture:** Pro bono project team
+- **Advocate Aurora Health:** Travis Hawks
+- **American Forests:** Pamela Tate
+- **Blacks in Green:** Naomi Davis, Nuri Madina, Stephan A. McBride
+- **Bloomberg Associates:** Adam Freed, Jacob Koch, Mira Atherton
+- **Bush Community Children's Garden of Hope / Trees for Chicago:** Karen Roothaan, Brian Lampert, Alvyn Walker
+- **Chicago Business Affairs and Consumer Protection:** Bryan Bautista
+- **Chicago Department of Environment:** Angela Tovar, Gabriela Wagener-Sobrero, Lindy Wordlaw, Kyra Woods
+- **Chicago Department of Public Health:** Ivonne Sambolin, Miguel Lopez, Nilsa Irizarry, Sandi Brown, Ma'Lore Ledet, James Scalzitti, Elena Ivanova, Chuck West, Rozzie Cribbs
+- **Chicago Department of Public Health — Community Safety Coordination Center:** Brandon Kime, Wayne Daniel, Arthur Kasowski, Bernardo Gomez, Catherome Ngoma, Greg Martinez, Desiree Kettler
+- **Chicago Department of Streets and Sanitation — Bureau of Forestry:** Malcolm Whiteside, Peter Czubak, Sarah Helding, Jared Shaffer, John Lough, Joseph McCarthy
+- **Chicago Department of Transportation:** Sean Wiedel, Jeff Brink, Allison Preble, Henry Johnson, Curtis McKinney
+- **Chicago Muslims Green Team:** Caroline K. Williams, Sara Camden Hou, Khawla Hammad, Maria Zaragoza, Rebecca Hunter, Joy Bailey, Layalee Beirat, Rohany Nayan, Reem
+- **Chicago Park District:** Cathy Breitenbach, Steffan Schoenauer
+- **Chicago Recycling Coalition:** Marjorie Isaacson
+- **Chicago Region Trees Initiative, The Morton Arboretum:** Lydia Scott, Murphy Westwood, Lindsay Darling, Trinity Pierce, Paul Gordon, Airis Cervantes, Carl Hament, Melinda Escobar, Sam Works, Zach Wirtz, Hilary Noble
+- **Chicago Wilderness:** Laura Reilly
+- **Citizens' Climate Lobby Chicago:** Benjamin Nagy
+- **City of Chicago Mayor's Office:** George Marquisos, Jessica Higgins, Andrew Miller, Laura Padilla
+- **Civic Consulting Alliance:** Tree Ambassador Program project team
+- **Coalition for a Better Chinese American Community:** Grace Chan McKibben, Elizabeth (Liz) Eisenlohr, Wenyan Wang, Vivian Zhang
+- **Davey Resource Group:** Lee Mueller
+- **DePaul University:** Jess Vogt, Michelle Stuhlmacher
+- **El Paseo Community Garden:** Paula Acevedo, Dalton Day, Noah Frazier
+- **Elevated Chicago:** Marly Schott, Roberto Requejo, Jannice Newson
+- **Environmental Protection and Energy Committee:** Leslie Perkins, Gina Parra-Hughes
+- **Equitable Resilience & Sustainability, LLC:** Cheryl A. Watson
+- **Forest Preserves of Cook County:** Kimberly Kalosky
+- **Friends for a Natural South Chicago:** Dana Kraus, Brandi Kishner, Elijah Rodriguez
+- **Friends of the Chicago River:** Tessa Murray
+- **Friends of the Forest Preserves:** Joy Bailey
+- **Galewood Neighbors:** Steve Green, Elizabeth M. Ranucci, Tom Drebenstedt
+- **Golden Gate Homeowners Association:** Deloris Lucas
+- **Greater Chatham Initiative:** Nedra Sims Fears, Jeremy Jacobson, Dion Turner
+- **Greencorps Chicago:** Andy Johnson, Andrew Hines
+- **Grow Greater Englewood:** L. Anton Seals, Jr., Bweza Itaagi, Jennifer Stewart, John Paul Jones, Adonnis Platt, Keith Harris, Wright
+- **Growing Home:** Janelle St. John, Zenobia Williams, Rashanah Baldwin, Laquandra Fair
+- **Homan Grown L3C:** Annamaria Leon, Pastor Reshorna Fitzpatrick
+- **I AM ABLE Center:** Carolyn L. Vessel, Tracie Worthy, Victoria Taylor, Floyd Vaughn, Tracy Daniel, Tamiyah Ragsdale
+- **Illinois Environmental Council:** Iyana Simba, Sergio Vargas
+- **Illinois Health and Hospital Association:** Lisa Harries
+- **Imani Village:** Juliette Tyson, Jalynn Webb, Ajiah Gilbert
+- **Independent Members:** Avigail Bailon, Daniel Rowe, Cherie Travis
+- **Keep Every Citizen Safe (KECS) Block Club:** Renee Nowlin
+- **Latinos Progresando:** Marcial Diaz, Monzerath Gutierrez, Esmeralda Castro, Mario Gastelum, Jessica Brant
+- **Lincoln Park Zoo:** Marybeth Johnson, Maureen Leahy, Vince Gomez, Katrina Quint
+- **LOS Youth Center:** Giselle Garcia, Bianca Moreno
+- **LUCHA:** Kiera (Casey) McKenna, Janece Ortiz
+- **Metropolitan Water Reclamation District of Greater Chicago:** Rolando Favela, Dean Alonistiotis
+- **Mi Villita Neighbors:** Wendy Hernandez, Risa Prezzano, Dulce Garduno, Howard Ehrman, Elijah Griggs, Carmen
+- **NeighborSpace:** Robin Cline
+- **Nordson Green Earth Foundation:** Sheetal Khedkar Rao, Christine Dannhausen-Brun
+- **North Lawndale Community Coordinating Council — GROWSS TREEmendous:** Annamaria Leon, Andrea Lee, Mamie Gray
+- **North Lawndale Greening Committee:** Shemuel Israel
+- **North River Commission / Albany Park Chamber of Commerce:** Eve Miller
+- **Northwestern University / Nature, Culture, and Human Health Network (NCH2):** Teresa (Terry) Horton, Laura Derks
+- **Openlands:** Daniella Pereira, Michael Dugan, Chris Kessler, Tom Ebeling, Alma Olavarria Gallegos, Molly Roche, Liam Nigro
+- **People for Community Recovery:** Adella Bass
+- **Project Vision:** Tolga Kesler, Karen Chiu
+- **Puerto Rican Cultural Center:** Jane Nicholson, Anissa Camacho, Juan Calderon
+- **Purdue University:** Troy Weber
+- **Riverdale Community Association:** Janet Bell
+- **Rush University Medical Center:** Ian Hughes, Katie Pittman
+- **Save Jackson Park:** Jeannette Hoyt
+- **Save Your Ash Chicago:** Maggie O'Keefe, Nancy Wade, John Friedmann, Laura Sabransky, Ashley Woodthorp
+- **Southeast Environmental Task Force:** Felicia Minley
+- **South Shore QLP Community Beautification/Stewardship:** Linda Young, Robin Bland
+- **Stone Temple Missionary Baptist Church:** Pastor Reshorna Fitzpatrick
+- **The Climate Reality Project — Chicago Metro Chapter:** Karen Daiter
+- **The Nature Conservancy:** John Legge, Joel Zavala
+- **The Partnership for Healthy Cities / Vital Strategies:** Christine Binder, Dan Kass
+- **The People's Council of Southeast Chicago:** Linda Gonzalez
+- **The Southwest Collective:** Rolando Favela, Hugo Diaz, Jaime Groth Searle
+- **The Student Conservation Association:** Samuel Vergara
+- **The Trust for Public Land:** Caroline O'Boyle
+- **Universidad Popular:** Elio Helius DeArrudah
+- **University of Chicago — Center for Spatial Data Science:** Marynia Kolak and her research team
+- **University of Illinois Chicago School of Public Health:** Elena Grossman
+- **U.S. Department of Health and Human Services:** Michelle Hoersch
+- **U.S. Forest Service:** Michael Rizo, Drew Hart, Jessica Rudnick
+- **Village of Oak Park — Office of Sustainability & Resilience:** Abby Zielinski
+- **Walder Foundation:** Jack Westwood
+- **Wayfinding, LLC:** Rebecca Hunter
+- **West Chesterfield Community Association / Greater Chatham Initiative:** Doug Williams
+- **Working Family Solidarity:** Leone Jose Bicchieri
+- **Working Family Solidarity — Women for Green Spaces (Mujeres por Espacios Verdes):** Claudia Galeno-Sanchez, Dulce Garduno
+- **Young Men's Network Association (YMEN):** Kimberly George
+
+There are also countless City employees, foresters, arborists, tree planting and maintenance crews, TreeKeepers, Tree Ambassadors, volunteers, and residents whose names may not appear here but whose work made this initiative possible.
+
+This list is not exhaustive and will continue to grow as this historical account evolves. If I have inadvertently omitted someone, please reach out to me so that their contributions can also be recognized.
+
+Thank you to everyone who helped turn an idea into reality and to those who continue to carry this work forward.
 
 
 ## SUGGESTED CITATION
