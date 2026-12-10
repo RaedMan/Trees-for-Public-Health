@@ -104,7 +104,52 @@ We got earmark funding from US Representative Sean Casten to fund seven more com
 
 
 ## RESULTS
-Details of metrics and results will be outlined soon, but by the end of 2022, the first year of the program, we achieved a net positive tree plantings vs tree loss for the first time in 10 years. This continues today. Also, 311 tree planting requests shifted from the northside to the west and south sides for the first time, with majority of tree plantings occurring in North Lawndale and other communities for the first time. It has also been studied that trees requested by TAP members survived over the two-year warranty of the tree vs non-TAP requested trees - showing that TAP-driven community-requested trees are invested in caring for those trees. See City's tracking of tree plantings up to 8/23/2023 at [Tree Canopy Equity Expansion](https://chirecoveryplan.com/programs/tree-canopy-equity-expansion/)
+### Tree Planting Accomplishments and Historical Milestones
+
+Our Roots Chicago established a five-year goal of planting 75,000 trees between 2022 and 2026, with an annual goal of 15,000 trees and an emphasis on equitable tree planting in historically marginalized and underserved communities.
+
+The following timeline documents significant milestones throughout the initiative, drawing primarily on official City of Chicago press releases and contemporaneous news coverage.
+
+| Date | Trees Planted | Historical Announcement or Milestone |
+| --- | ---: | --- |
+| April 29, 2022 | — | [Arbor Day announcement of Our Roots Chicago](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2022/april/TreeEquityInitiative.html), establishing the five-year goal of 75,000 trees through a $46 million investment. |
+| December 1, 2022 | 18,000+ | [Celebration of the 18,000th tree planting](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2022/december/Plants18000thTreeExceedingCityGoal.html), exceeding the first-year goal of 15,000 trees. |
+| April 2023 | — | [Arbor Day planting in Archer Heights with The Southwest Collective](https://citizennewspapergroup.com/news/2023/may/10/city-chicago-celebrates-arbor-day-begins-spring-tr/). |
+| December 2023 | 23,000 (annual) | [Year-end announcement of 23,000 trees planted, including 8,600 in neighborhoods with the highest need](https://www.chicagotribune.com/2023/12/25/chicago-planted-23000-trees-this-year-with-8600-going-to-neighborhoods-with-the-highest-need-officials-say/). |
+| April 16, 2024 | 41,000+ (cumulative) | [Earth Month tree planting partnership with the Chicago White Sox](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2024/april/white-sox-tree-planting.html). |
+| April 25, 2025 | 60,000+ (cumulative) | [Arbor Day celebration hosted by Blacks in Green in West Woodlawn](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2025/april/Chicago-Celebrates-Arbor-Day-with-Tree-Planting-Event.html), with over 25,000 trees reported planted in areas with the greatest need. |
+| November 19, 2025 | 68,000 (cumulative) | [Celebration in Austin of reaching 90% of the five-year planting goal](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2025/november/our-roots-90-percent.html). |
+| April 24, 2026 | 69,000+ (cumulative) | [Arbor Day celebration in Rogers Park](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2025/april/arbor-day-2026.html), with the City reporting that over 50% of new trees were planted in priority areas. |
+
+These figures reflect the planting totals reported at the time of each announcement and should not be interpreted as net tree gains or changes in urban tree canopy coverage. Final annual and cumulative planting totals will be incorporated as they become available.
+
+In October 2026, Tabor Whitney published a descriptive overview of the initiative, supported by Northwestern University's Trienens Institute for Sustainability and Energy's Adapt Initiative and The Nature Conservancy in Illinois, using data provided by the City of Chicago.
+
+The overview reported 67,883 trees planted between 2022 and 2025, including 46,866 by the Bureau of Forestry and 21,017 by the Chicago Department of Transportation. North Lawndale (2,712), Auburn Gresham (2,131), and South Lawndale (2,058) recorded the highest numbers of trees planted among Chicago's community areas. North Lawndale and South Lawndale were also the two original pilot communities for the Tree Ambassador Program.
+
+**Published reference:**
+Whitney, T. (2026, October 6). *Our Roots Chicago Program 2022–2025 Overview*. [ArcGIS StoryMaps](https://storymaps.arcgis.com/stories/747b267ba98642308e1ae56a25739d3e).
+
+
+### Additional Program Outcomes
+
+Beyond the number of trees planted, several other measures help demonstrate the accomplishments of Our Roots Chicago:
+
+- **Net tree gains:** By the end of 2022, Chicago achieved a net gain in street trees for the first time in a decade, reversing a trend of annual net losses from 2012 through 2021. Preliminary analyses of City planting and removal data also indicate a substantial citywide net gain during the first four years of Our Roots Chicago (2022–2025).
+- **311 tree planting requests:** Whitney (2026) reported that tree planting requests increased from 21,277 during 2018–2021 to 66,997 during 2022–2025, an increase of approximately 215%. Many of the largest increases occurred in priority community areas and other neighborhoods on Chicago's South and West Sides.
+- **Tree Ambassador Program:** Whitney (2026) reported that more than 3,000 trees were planted through requests supported by TAP between 2022 and 2025.
+- **Tree survival and community stewardship:** Research conducted by Sydney Bosley and Dr. Jess Vogt of DePaul University's [Lab for Urban Forestry in the Anthropocene (LUFA)](https://www.lufa-depaul.org/ourroots.html) examined the survival and condition of approximately 1,200 street trees planted in 2022 and 2023 across 36 census tracts. Their findings, presented to the Chicago Urban Forestry Advisory Board (UFAB) on April 3, 2025, showed lower observed tree mortality in Our Roots census tracts (5.6%) compared with matched non-Our Roots census tracts (9.9%), representing approximately 43% lower observed tree mortality.
+
+**Research reference:**
+Bosley, S., & Vogt, J. (2025, April 3). *Evaluating Our Roots Chicago, an equity-based tree-planting program: Survival and condition of recently planted trees* [Research presentation handout]. Chicago Urban Forestry Advisory Board. [LUFA research project](https://www.lufa-depaul.org/ourroots.html).
+
+While the Tree Ambassador Program initially focused on Our Roots Chicago priority communities, its geographic reach expanded as the program grew. Further research distinguishing the effects of TAP participation from other components of Our Roots Chicago would help us better understand the relationship between community involvement, pre-planting decision-making, tree stewardship, and long-term tree survival.
+
+Early City tracking of planting accomplishments is available through the Chicago Recovery Plan's [Tree Canopy Equity Expansion](https://chirecoveryplan.com/programs/tree-canopy-equity-expansion/) webpage.
+
+Together, these outcomes demonstrate progress beyond planting numbers alone, including reversing historical net tree losses, increasing resident participation, directing tree planting toward historically underserved communities, and promising early findings regarding tree survival. Long-term success will depend on sustaining equitable tree planting while maintaining and preserving the existing urban canopy.
+
+Additional documentation and analyses, including annual net tree gains and losses, tree survival, and changes in canopy coverage, will be incorporated in future versions of this living historical account.
 
 
 ### Tree Canopy, Extreme Heat, and Mortality
