@@ -69,15 +69,16 @@ This became the [Tree Ambassador Program](https://mortonarb.org/plant-and-protec
 ## RESULTS
 Details of metrics and results will be outlined soon, but by the end of 2022, the first year of the program, we achieved a net positive tree plantings vs tree loss for the first time in 10 years. This continues today. Also, 311 tree planting requests shifted from the northside to the west and south sides for the first time, with majority of tree plantings occurring in North Lawndale and other communities for the first time. It has also been studied that trees requested by TAP members survived over the two-year warranty of the tree vs non-TAP requested trees - showing that TAP-driven community-requested trees are invested in caring for those trees. See City's tracking of tree plantings up to 8/23/2023 at [Tree Canopy Equity Expansion](https://chirecoveryplan.com/programs/tree-canopy-equity-expansion/)
 
+
 ### Tree Canopy, Extreme Heat, and Mortality
 
-In 2026, our research team published a peer-reviewed longitudinal analysis of the relationships between urban tree canopy, temperature, and mortality in Chicago neighborhoods using data from 2011 to 2021.
+In 2026, our research team from the [Defusing Disasters Working Group](https://buffett.northwestern.edu/research/global-working-groups/defusing-disasters.html) at Northwestern University's Buffett Institute for Global Affairs, in collaboration with research partners, published a peer-reviewed longitudinal analysis of the relationships between urban tree canopy, temperature, and mortality in Chicago neighborhoods using data from 2011 to 2021.
 
-We found that year-to-year increases in tree canopy were significantly associated with reduced all-cause mortality, as well as mortality related to cardiovascular, respiratory, musculoskeletal, and mental health conditions. The association between canopy loss and mortality was particularly pronounced in Chicago's hottest neighborhoods.
+We found that year-to-year increases in tree canopy were significantly associated with reduced all-cause mortality, as well as mortality related to cardiovascular, respiratory, musculoskeletal, and mental health conditions. The association between canopy loss and increased mortality was particularly pronounced in Chicago's hottest neighborhoods.
 
 These findings reinforce the public health rationale for Our Roots Chicago and the importance of not only equitably planting new trees but also maintaining and preserving the existing urban canopy.
 
-Garcia et al. (2026). [Increasing Urban Tree Canopy Associated With Reduced Mortality: A Longitudinal Analysis of Chicago Neighborhoods](https://doi.org/10.1029/2025GH001651). *GeoHealth, 10*(8), e2025GH001651.
+Garcia, H. C., Graffy, P. M., Barrett, B. W., Visa, M. A., Jia, J., Mallen, E., Mansour, R., Briggs, G., Ford, T., Wuebbles, D. J., Allen, N., Horton, T. H., Kho, A., & Horton, D. E. (2026). Increasing urban tree canopy associated with reduced mortality: A longitudinal analysis of Chicago neighborhoods. *GeoHealth, 10*(8), Article e2025GH001651. https://doi.org/10.1029/2025GH001651
 
 
 ## FINAL THOUGHTS
