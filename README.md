@@ -1,5 +1,8 @@
 # Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25052305.svg)](https://doi.org/10.5281/zenodo.25052305)
+
+**First published December 10, 2026:** [Download Version 1.0 — Zenodo archival edition](https://doi.org/10.5281/zenodo.25052305).
 
 ## About This Living Document
 
