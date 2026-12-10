@@ -236,6 +236,17 @@ Everyone has the right to access nature and its health benefits—and to thrive�
 **Someday, we won't be able to tell where nature ends and the city begins, it will become one.**
 
 
+## HISTORICAL ARCHIVES AND ADDITIONAL RESOURCES
+
+Throughout the development and implementation of Our Roots Chicago, I maintained records of our community collaborations, presentations, events, media coverage, and related research. These resources provide additional historical context and document the evolution of Chicago's tree equity efforts.
+
+- **[Tree Equity Working Group Meeting Presentations (2021–2024)](https://drive.google.com/drive/folders/1D34uBcbGosKeqpdlFMM7ARceWhSwcFIg?usp=sharing):** An archive I created for members of the Tree Equity Working Group, organized by year, documenting presentations, program development, discussions, and reported accomplishments.
+
+- **[Tree Equity Photographic and Video Archive](https://drive.google.com/drive/folders/1TeG80QkoxMOT4EpQwL6XBjEx2_ymiHQP?usp=sharing):** A collection of photographs and videos documenting Tree Ambassador trainings, tree planting ceremonies, community collaborations, advisory board activities, and partner events.
+
+- **[Media Coverage, Publications, and Related Resources](https://docs.google.com/spreadsheets/d/1SSurq5belqz12KQmrB5zPiwLXMXpJdQf9ES_yZvhs4g/edit?usp=sharing):** An ongoing compilation of media coverage, publications, and other resources related to my public health and environmental work. Within the Environmental Innovation tab, filter the Project column (Column E) for `TREES` and `TREES & HEAT` to view resources relevant to this historical account.
+
+
 ## ACKNOWLEDGMENTS
 
 Our Roots Chicago was never the accomplishment of one person, organization, department, or administration. It was made possible by the collective efforts of residents, community organizations, government colleagues, researchers, nonprofit partners, and many others who shared a vision of a healthier and more equitable Chicago.
