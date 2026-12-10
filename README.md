@@ -367,6 +367,8 @@ This independently maintained historical account is intended to promote transpar
 
 Copyright © 2019–2026 Raed Mansour, to the extent that the author owns the rights to the original narrative, commentary, and analysis. All rights reserved.
 
+**Repository cover photograph:** Mural created in 2013 by children from the Sunlight African Community Center (SACC) with Megan Hogan, beneath the Lake Shore Drive bridge at Montrose Avenue in Chicago. [Photograph by Raed Mansour](https://www.flickr.com/photos/raedmansour/48533524576/), 2019, licensed under [Creative Commons Attribution 2.0 (CC BY 2.0)](https://creativecommons.org/licenses/by/2.0). Rights to the underlying artwork remain with its respective rights holders.
+
 Historical facts, publicly available information, ideas, and methods are not claimed as proprietary. Official government work products and third-party materials remain subject to their respective ownership, copyrights, and applicable licensing terms.
 
 Readers are encouraged to reference and cite this work, with appropriate attribution, to advance public health, tree equity, environmental justice, and community-driven urban forestry. Reproduction, republication, or adaptation of copyrighted material beyond uses permitted by applicable law requires permission from the respective rights holder.
