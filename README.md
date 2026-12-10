@@ -81,6 +81,10 @@ As you can see, there are a multitude of community organizations, government dep
 
 Everyone has the right to access nature and its health benefits—and to thrive—just as nature and animals require within healthy ecosystems. We brought nature right to thousands of people's homes through Our Roots Chicago - to directly see and feel the benefits of having nature outside their front door. Someday, we won't be able to tell where nature ends and the city begins, it will become one.
 
-Please cite this work as:
+## SUGGESTED CITATION
 
-## *Mansour, R. (n.d.). Trees for Public Health [Source code; project initiated 2019; regularly updated through 2025]. GitHub. Retrieved (Month, Day, Year), from https://github.com/RaedMan/Trees-for-Public-Health*
+Mansour, R. (n.d.). *Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago* [Living historical document]. GitHub. Retrieved (Month Day, Year), from https://github.com/RaedMan/Trees-for-Public-Health
+
+**Project initiated:** July 19, 2019
+
+**Author ORCID:** [0000-0002-8484-0730](https://orcid.org/0000-0002-8484-0730)
