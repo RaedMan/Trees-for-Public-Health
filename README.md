@@ -297,13 +297,13 @@ Affiliations reflect the organizations with which individuals collaborated durin
 - **University of Chicago — Center for Spatial Data Science:** Marynia Kolak and her research team
 - **University of Illinois Chicago School of Public Health:** Elena Grossman
 - **U.S. Department of Health and Human Services:** Michelle Hoersch
-- **U.S. Forest Service:** Michael Rizo, Drew Hart, Jessica Rudnick
+- **U.S. Forest Service:** Michael Rizo, Drew Hart, Jessica Rudnick, Liana Smale
 - **Village of Oak Park — Office of Sustainability & Resilience:** Abby Zielinski
 - **Walder Foundation:** Jack Westwood
 - **Wayfinding, LLC:** Rebecca Hunter
 - **West Chesterfield Community Association / Greater Chatham Initiative:** Doug Williams
+- **Women for Green Spaces (Mujeres por Espacios Verdes):** Claudia Galeno-Sanchez, Dulce Garduno
 - **Working Family Solidarity:** Leone Jose Bicchieri
-- **Working Family Solidarity — Women for Green Spaces (Mujeres por Espacios Verdes):** Claudia Galeno-Sanchez, Dulce Garduno
 - **Young Men's Network Association (YMEN):** Kimberly George
 
 There are also countless City employees, foresters, arborists, tree planting and maintenance crews, TreeKeepers, Tree Ambassadors, volunteers, and residents whose names may not appear here but whose work made this initiative possible.
