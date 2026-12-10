@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this work if you use it in your research, policy, or publications."
+message: "Please cite the published Zenodo edition of this living historical account if you use it in your research, policy, or publications."
 title: "Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago"
 type: dataset
 authors:
@@ -26,7 +26,25 @@ keywords:
   - Environmental justice
   - Health equity
   - Climate adaptation
-  - Community-driven research
+  - Extreme heat
+  - Community-driven urban forestry
+  - Community partnerships
+  - Tree Ambassador Program
   - Public policy
   - Chicago
   - Our Roots Chicago
+preferred-citation:
+  type: report
+  title: "Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago"
+  authors:
+    - family-names: Mansour
+      given-names: Raed
+      orcid: "https://orcid.org/0000-0002-8484-0730"
+      affiliation: "Independent Environmental Public Health Researcher and Policy Advisor"
+  year: 2026
+  date-published: 2026-12-10
+  version: "1.0"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25052305"
+  url: "https://doi.org/10.5281/zenodo.25052305"
