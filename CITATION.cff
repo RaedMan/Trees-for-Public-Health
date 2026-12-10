@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite this work if you use it in your research, policy, or publications."
+title: "Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago"
+type: dataset
+authors:
+  - family-names: Mansour
+    given-names: Raed
+    orcid: "https://orcid.org/0000-0002-8484-0730"
+    affiliation: "Independent Environmental Public Health Researcher and Policy Advisor"
+repository-code: "https://github.com/RaedMan/Trees-for-Public-Health"
+url: "https://raedmansour.com"
+abstract: >
+  An evolving firsthand historical account of the
+  conceptualization, development, implementation, and
+  outcomes of Our Roots Chicago, initiated in July 2019.
+  This work documents the public health foundations,
+  community partnerships, scientific evidence, policy
+  frameworks, and operational innovations that helped
+  shape Chicago's community-driven, data-informed
+  tree equity initiative.
+keywords:
+  - Tree equity
+  - Urban forestry
+  - Urban tree canopy
+  - Public health
+  - Environmental justice
+  - Health equity
+  - Climate adaptation
+  - Community-driven research
+  - Public policy
+  - Chicago
+  - Our Roots Chicago
