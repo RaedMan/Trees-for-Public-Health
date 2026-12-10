@@ -74,6 +74,11 @@ By the time I left CDPH in November 2024, the TEWG had grown to nearly 200 peopl
 
 The TEWG helped design the Our Roots Chicago logo and requested that we create a City website to address misconceptions about trees and serve as a public resource for promoting trees and their benefits. Members also helped design the website and its content, develop marketing materials, and shape the direction and goals of the initiative. With representatives from across City government present at every meeting, it was a unique opportunity for communities, researchers, and government to regularly come together for direct discussions about Chicago's urban forest.
 
+In June 2023, I presented Our Roots Chicago at a workshop convened by the National Academies of Sciences, Engineering, and Medicine (NASEM). The initiative's approach to identifying priority communities, the role of the Tree Equity Working Group, and the development of the Tree Ambassador Program were subsequently documented in the published workshop proceedings under the section "Planting Trees for Equity" (p. 7). At the time of the workshop, the TEWG had grown to more than 135 members.
+
+**Published reference:**
+National Academies of Sciences, Engineering, and Medicine. (2023). *Communities, climate change, and health equity: Lessons learned in addressing inequities in heat-related climate change impacts: Proceedings of a workshop—in brief*. The National Academies Press. https://doi.org/10.17226/27204
+
 
 ## TREE AMBASSADOR PROGRAM
 
@@ -96,6 +101,7 @@ We found that year-to-year increases in tree canopy were significantly associate
 
 These findings reinforce the public health rationale for Our Roots Chicago and the importance of not only equitably planting new trees but also maintaining and preserving the existing urban canopy.
 
+**Published reference:**
 Garcia, H. C., Graffy, P. M., Barrett, B. W., Visa, M. A., Jia, J., Mallen, E., Mansour, R., Briggs, G., Ford, T., Wuebbles, D. J., Allen, N., Horton, T. H., Kho, A., & Horton, D. E. (2026). Increasing urban tree canopy associated with reduced mortality: A longitudinal analysis of Chicago neighborhoods. *GeoHealth, 10*(8), Article e2025GH001651. https://doi.org/10.1029/2025GH001651
 
 
