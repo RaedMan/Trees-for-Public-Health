@@ -20,6 +20,18 @@ I began an [Openlands' TreeKeepers](https://openlands.org/programs/treekeepers-c
 
 Prior to this, we were working on Phase 1 of [The Partnership for Healthy Cities](https://cities4health.org) award that was applied for by CDPH in 2017 and funded the Center for Spatial Data Science at University of Chicago to collect and visualize baseline air quality data for the City of Chicago from NASA satellites, EPA sensor networks, USGS, and NOAA climate data. In Phase 2, we added trees to mapping air quality in 2020 after pitching the ideas of using a map-based tool that can help prioritize communities and allocate trees and resources internally to CDPH and the Mayor's Office, and then to CRTI and USFS in December 2019. CRTI's Tree Canopy data was added to public health, environmental, social and economic data to better understand tree canopy in vulnerable neighborhoods throughout the city and to reduce the impacts of climate change on these communities. The Center for Spatial Data Science created an Environmental Tool that was piloted from late 2021 to 2022.
 
+This early collaboration between CDPH and the University of Chicago's Center for Spatial Data Science, with the instrumental contributions of Dr. Marynia Kolak in integrating environmental, public health, and sociodemographic data to advance tree equity, was documented in the University's 2021 article, [*What is tree equity? A new tool from UChicago data scientists is helping to transform neighborhood health*](https://news.uchicago.edu/story/what-tree-equity-new-tool-uchicago-data-scientists-helping-transform-neighborhood-health).
+
+The Community Tree Equity Tool laid the groundwork for what subsequently became [ChiVes](https://chichives.com/about), a data collaborative and community mapping application that grew out of our earlier work through the Partnership for Healthy Cities.
+
+Following Marynia's departure to the University of Illinois Urbana-Champaign (UIUC), we expanded our existing collaboration with The Morton Arboretum's Chicago Region Trees Initiative (CRTI), working closely with Dr. Lindsay Darling, whose expertise in GIS, spatial analysis, and urban forestry data was instrumental in advancing our tree equity strategy.
+
+Both Marynia and Lindsay contributed far more than maps and visualizations. Through different analytical approaches, they helped us rank Chicago's community areas to identify priority areas for equitable tree planting and provided the underlying data to inform our decision-making. In the interest of transparency and to support community-driven decision-making, we made their data and supporting documentation available to the Tree Equity Working Group (TEWG):
+
+- **Dr. Marynia Kolak — Chicago Healthy Regions and Policies Lab:** [Community Tree Equity Tool data and supporting methodological documentation](https://drive.google.com/drive/folders/1gxWo7At1OgHhYGqIQs77b0hJG3C4OQBv?usp=drive_link).
+- **Dr. Lindsay Darling — Chicago Region Trees Initiative, The Morton Arboretum:** [2023 Community Area Tree Equity Ranking data](https://drive.google.com/drive/folders/1FjqZG45-QFLfxv9CFSpWQiBJtPZDPMas?usp=sharing).
+
+The [original CRTI Priority Map](https://www.arcgis.com/home/item.html?id=0700702eb8fa4c31a4d957d71a09d690#overview), which helped inform this work, has since been retired. CRTI continues to make its updated [Priority Maps](https://mortonarb.org/plant-and-protect/chicago-region-trees-initiative/priority-maps/) available.
 
 ## PLAN
 
