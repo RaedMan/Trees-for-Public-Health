@@ -44,7 +44,7 @@ preferred-citation:
   year: 2026
   date-published: 2026-12-10
   version: "1.0"
-   publisher:
+  publisher:
     name: Zenodo
   institution:
     name: Zenodo
