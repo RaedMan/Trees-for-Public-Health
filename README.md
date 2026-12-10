@@ -226,7 +226,7 @@ Affiliations reflect the organizations with which individuals collaborated durin
 - **Bush Community Children's Garden of Hope / Trees for Chicago:** Karen Roothaan, Brian Lampert, Alvyn Walker
 - **Chicago Business Affairs and Consumer Protection:** Bryan Bautista
 - **Chicago Department of Environment:** Angela Tovar, Gabriela Wagener-Sobrero, Lindy Wordlaw, Kyra Woods
-- **Chicago Department of Public Health:** Ivonne Sambolin, Miguel Lopez, Nilsa Irizarry, Sandi Brown, Ma'Lore Ledet, James Scalzitti, Elena Ivanova, Chuck West, Rozzie Cribbs
+- **Chicago Department of Public Health:** Commissioner Allison Arwady, Ivonne Sambolin, Miguel Lopez, Nilsa Irizarry, Sandi Brown, Ma'Lore Ledet, James Scalzitti, Elena Ivanova, Chuck West, Rozzie Cribbs
 - **Chicago Department of Public Health — Community Safety Coordination Center:** Brandon Kime, Wayne Daniel, Arthur Kasowski, Bernardo Gomez, Catherome Ngoma, Greg Martinez, Desiree Kettler
 - **Chicago Department of Streets and Sanitation — Bureau of Forestry:** Malcolm Whiteside, Peter Czubak, Sarah Helding, Jared Shaffer, John Lough, Joseph McCarthy
 - **Chicago Department of Transportation:** Sean Wiedel, Jeff Brink, Allison Preble, Henry Johnson, Curtis McKinney
