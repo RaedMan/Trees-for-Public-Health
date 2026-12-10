@@ -166,7 +166,7 @@ Garcia, H. C., Graffy, P. M., Barrett, B. W., Visa, M. A., Jia, J., Mallen, E., 
 
 ## FINAL THOUGHTS
 
-The benefits of trees are multifold and include promoting physical and mental health, improving social cohesion, reducing stress, enhancing property values, reducing energy costs, mitigating climate change, reducing urban heat islands, managing stormwater, reducing soil erosion and air pollution, supporting biodiversity, and providing critical habitat for birds, small animals, and essential insects. A growing body of research, including the 2020 scoping review [*Urban Trees and Human Health*](https://pmc.ncbi.nlm.nih.gov/articles/PMC7345658/), reinforces the importance of urban forestry as a public health strategy.
+The many benefits of trees include promoting physical and mental health, improving social cohesion, reducing stress, enhancing property values, reducing energy costs, mitigating climate change, reducing urban heat islands, managing stormwater, reducing soil erosion and air pollution, supporting biodiversity, and providing critical habitat for birds, small animals, and essential insects. A growing body of research, including the 2020 scoping review [*Urban Trees and Human Health*](https://pmc.ncbi.nlm.nih.gov/articles/PMC7345658/), reinforces the importance of urban forestry as a public health strategy.
 
 Despite these well-documented benefits, city policies and practices often prioritize protecting built infrastructure without adequately accounting for the public health consequences of losing trees or limiting opportunities to plant them. The 2026 perspective article [*Treeless streets and sleepless nights: How cities overprotect infrastructure and underprotect citizens*](https://www.sciencedirect.com/science/article/pii/S016920462600099X) challenges this imbalance and calls for a more integrated, resilience-based approach to urban infrastructure and risk management. Trees should not be viewed as obstacles to urban infrastructure but as essential infrastructure themselves. Protecting our built environment should not come at the expense of protecting human health or the natural systems upon which we depend.
 
@@ -180,15 +180,17 @@ Michael Pinto, a principal at NAC Architecture specializing in community design-
 
 Throughout my work co-developing and implementing Our Roots Chicago, I encountered similar concerns in conversations with some people. These included discussions with City staff regarding reluctance to plant evergreen trees and pruning lower branches to approximately six feet above the ground to accommodate police sightlines.
 
-Another argument against equitable tree planting is that it causes gentrification and residential displacement. While developing and implementing Our Roots Chicago, this argument was raised by some who weren't residents in priority communities we were working with. There never was evidence that planting street trees causes residential displacement and I didn't want to add unfounded limits to communities that have already had to live with limits on progress in their neighborhoods to begin with.
+Another argument against equitable tree planting is that it causes gentrification and residential displacement. While developing and implementing Our Roots Chicago, this argument was raised by some who weren't residents in priority communities we were working with. No evidence was presented to me that planting street trees causes residential displacement, and I didn't want to add unfounded limits to communities that have already had to live with limits on progress in their neighborhoods.
 
 Research conducted in Chicago itself challenges this assumption. A 2022 study, [*The role of green space in Chicago's gentrification*](https://doi.org/10.1016/j.ufug.2022.127569), found no statistically significant association between increases in park or non-park green space and the likelihood of gentrification. A subsequent 2023 study, [*Experiences with environmental gentrification: Evidence from Chicago*](https://ecommons.luc.edu/ies_facpubs/56/), similarly found no significant correlation between increased green area and demographic change, with the exception of the 606 elevated linear park. Planting street trees at the request of residents should not be conflated with large-scale urban redevelopment projects.
 
 It is paternalistic to suggest that historically marginalized Black and Brown communities should be denied the same health and environmental benefits that wealthier, predominantly White communities have enjoyed for generations, based on assumptions made on their behalf. Communities have the right to determine their own environmental priorities. If displacement is the problem, address displacement rather than withholding essential public health investments from communities that have already endured generations of disinvestment. As physician-scientists Max Jordan Nguemeni Tiako and Eugenia C. South wrote in their December 9, 2021, Washington Post opinion piece, [*Don't mock 'tree equity.' It has health benefits.*](https://www.washingtonpost.com/opinions/2021/12/09/dont-mock-tree-equity-it-has-health-benefits/):
 
 > Trees are not nice-to-have amenities, reserved for people and communities that have benefited from long-standing public and private investment.
-> 
-As one community member stated at a Tree Ambassador training told us all, *"It's not gentrification if it's done by us. We deserve the same benefits that other neighborhoods get."*
+
+As one community member told us all during a Tree Ambassador training:
+
+> "It's not gentrification if it's done by us. We deserve the same benefits that other neighborhoods get."
 
 We summarized some of these benefits in a video produced by Bloomberg Associates, who provided instrumental support in managing Our Roots Chicago during its first two years: [*Why Tree Planting is Necessary for a Healthy Economy and Environment*](https://www.youtube.com/watch?v=C2BaoUcfjQc).
 
