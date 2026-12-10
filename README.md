@@ -100,8 +100,11 @@ In 2023, through a partnership facilitated by Civic Consulting Alliance, Accentu
 
 This collaboration is documented on Civic Consulting Alliance's website, [*Small Projects, Massive Waves — Optimizing Chicago’s Tree Planting*](https://www.ccachicago.org/news-projects/small-projects-massive-waves#:~:text=Optimizing%20Chicago%E2%80%99s%20Tree%20Planting), under the Economic Vitality section.
 
+Our first Tree Ambassador pilot in South Lawndale was funded by the City of Chicago, while our second pilot in North Lawndale was funded by the U.S. Forest Service. We subsequently expanded the program to seven additional community organizations through a portion of the [$750,000 in congressional earmark funding](https://mortonarb.org/news/arboretum-planting-3000-trees-in-chicago-region/) secured for The Morton Arboretum and CRTI with the support of U.S. Representative Sean Casten.
 
-We got earmark funding from US Representative Sean Casten to fund seven more community organizations. That is when Lydia and I applied for IRA funding from the USFS and we won funding for 50 more community organizations!
+During these early stages, we experimented with different funding amounts and approaches to supporting community organizations. As the program expanded, we began organizing participating organizations into cohorts and eventually standardized the funding model to provide up to $20,000 per organization.
+
+Lydia and I then applied for additional funding through the Inflation Reduction Act (IRA) from the U.S. Forest Service. As announced by the City on [April 16, 2024](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2024/april/white-sox-tree-planting.html), $640,000 in IRA funding would support 32 additional Tree Ambassador community organizations over the next two to four years. The program continues to receive funding and expand its reach across Chicago.
 
 *More details of the TAP development will be outlined here soon.*
 
