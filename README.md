@@ -354,11 +354,19 @@ Thank you to everyone who helped turn an idea into reality and to those who cont
 
 ## SUGGESTED CITATION
 
-Mansour, R. (n.d.). *Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago* [Living historical document]. GitHub. Retrieved (Month Day, Year), from https://github.com/RaedMan/Trees-for-Public-Health
+For scholarly citation, please reference the published, archived edition of this living historical account:
+
+Mansour, R. (2026). *Trees for Public Health: The Origins, Development, and Implementation of Our Roots Chicago* (Version 1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25052305
+
+**First published:** December 10, 2026
 
 **Project initiated:** July 19, 2019
 
 **Author ORCID:** [0000-0002-8484-0730](https://orcid.org/0000-0002-8484-0730)
+
+**Living document:** [GitHub repository](https://github.com/RaedMan/Trees-for-Public-Health)
+
+The GitHub repository will continue to evolve as additional historical documentation, program outcomes, and research findings become available. Subsequent archival editions will be published through Zenodo.
 
 
 ## COPYRIGHT AND USE
