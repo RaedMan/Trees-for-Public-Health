@@ -103,12 +103,6 @@ We got earmark funding from US Representative Sean Casten to fund seven more com
 *More details of the TAP development will be outlined here soon.*
 
 
-
-This became the [Tree Ambassador Program](https://mortonarb.org/plant-and-protect/chicago-region-trees-initiative/tree-ambassador-program) (TAP). By working with communities to develop the necessary training and support to get public trees accepted by residents and planted in their neighborhoods, in partnership with the Morton Arboretum's Chicago Region Trees Initiative. In 2023, Accenture provided pro bono support to help us refine, formalize, and scale the TAP from pilot to program. This work helped facilitate the transition of the program I had developed at CDPH to The Morton Arboretum's Chicago Region Trees Initiative (CRTI) for ongoing administration and expansion. We got earmark funding from US Representative Sean Casten to fund seven more community organizations. That is when Lydia and I applied for IRA funding from the USFS and we won funding for 50 more community organizations!
-
-*More details of the TAP development will be outlined here soon.*
-
-
 ## RESULTS
 Details of metrics and results will be outlined soon, but by the end of 2022, the first year of the program, we achieved a net positive tree plantings vs tree loss for the first time in 10 years. This continues today. Also, 311 tree planting requests shifted from the northside to the west and south sides for the first time, with majority of tree plantings occurring in North Lawndale and other communities for the first time. It has also been studied that trees requested by TAP members survived over the two-year warranty of the tree vs non-TAP requested trees - showing that TAP-driven community-requested trees are invested in caring for those trees. See City's tracking of tree plantings up to 8/23/2023 at [Tree Canopy Equity Expansion](https://chirecoveryplan.com/programs/tree-canopy-equity-expansion/)
 
