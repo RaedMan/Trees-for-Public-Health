@@ -41,7 +41,7 @@ To guide the framework, I used CDPH's Healthy Chicago 2025 to advance racial equ
 
 To justify CDPH involvement in tree planting to further the health of neighborhoods, the City of Chicago had adopted a “health in all policies” approach to make sure that the government works with communities to shape our social, economic, and physical environments in ways that promote health and racial equity.
 
-Finally, Our Roots Chicago had to ensure equity and grounded in budget, plans, policies and programs that align, especially since the funding is through Chicago’s first-ever social bond issuance. The following are what finally guided Our Roots Chicago:
+Finally, Our Roots Chicago had to be grounded in equity and aligned with existing and emerging City budgets, plans, policies, and programs. This was particularly important given the funding through Chicago's first-ever social bond issuance. The following policy and funding frameworks guided the initiative's development, implementation, and subsequent institutional alignment:
 
 * **Chicago Climate Bond -** *$173M social bond (the first time the City of Chicago issued one) to invest in meaningful, substantive, and justice-oriented climate projects that will provide the City’s underserved communities with resilient infrastructure and green workforce development opportunities. <ins>$46 million for equity tree planting (75,000 trees in 5 years)</ins>.[(1)](https://www.chicago.gov/content/dam/city/sites/climate-action-plan/documents/bond_info.pdf)*
       
